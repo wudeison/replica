@@ -1,0 +1,103 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Times New Roman', Times, serif;
+    line-height: 1.6;
+    background: #f8f3f3;
+    color: #222020;
+
+}
+.header.titulo{
+    display: flex;
+    background: #201f1f;
+    color: white;
+    padding: 15px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 1;
+    z-index: 800;
+}
+header.titulo h2 strong{
+color: #4681a3;
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+} 
+nav ul li a{
+    color: #333;
+    text-decoration: none;
+    font-weight: 450;
+    transition: color 0.3s;
+}
+nav ul li a:hover{
+    color: #007BFF;
+}
+
+} 
+.boton:hover{
+    background-color: #86b4e6;
+    
+}
+.boton:hover{
+    background: linear-gradient(to right, #5796dd, #afd8cc);
+}
+.servicios{
+    display: flex;
+  gap: 25px;
+  padding: 70px 60px;
+  background: #fff;
+}
+.servicios-intro {
+    color: #fff;
+    font-size: 18px;
+    border-radius: 10px;
+    padding: 50px 20px;
+} 
+.servicios-intro h5{
+    font-size: 12px;
+  letter-spacing: 2px;
+  opacity: 0.9;
+  margin-bottom: 13px;
+}
+.servicios-intro h2{
+    font-size: 30px;
+    line-height: 1.4;
+    line-height: 1.4;
+}
+.servicios-tarjeta{
+    display: flex;
+    flex: 3;
+    gap: 20px;
+
+}
+.tarjeta{
+    background: #f4f4f4;
+    padding: 20px 15px;
+    border-radius: 10px;
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 10);
+    flex: 1;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.tarjeta:hover{
+    transform: translateY(-6px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 12);
+}
+.tarjeta h3{
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: #302f2f;
+}
+.tarjeta p{
+    font-size: 14px;
+    color: #555;
+    line-height: 1.5;
+}

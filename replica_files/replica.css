@@ -1,0 +1,22 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Times New Roman', Times, serif;
+    line-height: 1.6;
+    background: #cec8c8;
+    color: #222020;
+
+}
+.header{
+    display: flex;
+    background: #201f1f;
+    color: rgb(236, 232, 232);
+    padding: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
